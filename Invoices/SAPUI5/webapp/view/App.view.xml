@@ -1,0 +1,10 @@
+<mvc:View id="_IDGenView" 
+    controllerName="logaligroup.SAPUI5.controller.App"
+    xmlns="sap.m" xmlns:mvc="sap.ui.core.mvc">
+    <Button id="_IDGenButton" text="{i18n>showHelloButtonText}" press=".onShowHello" />
+    <Input id="_IDGenInput" 
+           value="{/recipient/name}"
+           description="Hello {/recipient/name}"
+           valueLiveUpdate="true"
+           width="60%"></Input>
+</mvc:View>
