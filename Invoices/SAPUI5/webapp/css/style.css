@@ -1,0 +1,10 @@
+.boldElement {
+    font-weight: bold;
+}
+
+.productRating {
+    padding: 0.75rem;
+    display: flex;
+    align-items: center;   
+}
+

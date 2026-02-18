@@ -1,0 +1,23 @@
+<mvc:View controllerName="logaligroup.SAPUI5.controller.Details"
+          xmlns="sap.m" 
+          xmlns:mvc="sap.ui.core.mvc"
+          xmlns:core="sap.ui.core"
+          xmlns:logali="logaligroup.SAPUI5.control"
+          displayBlock="true">
+        
+    <Page id="_IDGenPage1" title="{i18n>detailsPageTitle}" showNavButton="true" navButtonPress=".onNavBack">
+        <ObjectHeader id="_IDGenObjectHeader" title="{northwind>Quantity} x {northwind>ProductName}">
+            <attributes>
+                <ObjectAttribute id="_IDGenObjectAttribute"  text="{northwind>ShipName}" />
+                <ObjectAttribute id="_IDGenObjectAttribute1" text="{northwind>ShipAddress}" />
+                <ObjectAttribute id="_IDGenObjectAttribute2" text="{northwind>City}" />
+                <ObjectAttribute id="_IDGenObjectAttribute3" text="{northwind>ShipRegion}" />
+                <ObjectAttribute id="_IDGenObjectAttribute4" text="{northwind>ShipPostalCode}" />
+                <ObjectAttribute id="_IDGenObjectAttribute5" text="{northwind>ShipCountry}" />
+                <ObjectAttribute id="_IDGenObjectAttribute6" text="{northwind>CustomerId}" />
+                <ObjectAttribute id="_IDGenObjectAttribute7" text="{northwind>CustomerName}" />
+            </attributes>
+        </ObjectHeader>
+        <logali:ProductRating id="rating" class="sapUISmallMarginBeginEnd" change=".onRatingChange"/>
+    </Page>
+</mvc:View>

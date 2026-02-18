@@ -1,1 +1,10 @@
-{"folders":[{"path":"Invoices"}],"settings":{}}
+{
+    "folders": [
+        {
+            "path": "Invoices"
+        }
+    ],
+    "settings": {
+        "breadcrumbs.enabled": true
+    }
+}

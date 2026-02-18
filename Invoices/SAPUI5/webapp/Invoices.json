@@ -1,0 +1,44 @@
+{
+  "Invoices": [
+    {
+      "ProductName": "Laptop Dell XPS 13",
+      "Quantity": 2,
+      "ExtendedPrice": 2599.98,
+      "ShipperName": "DHL",
+      "ShippedDate": "2026-02-10",
+      "Status": "A"
+    },
+    {
+      "ProductName": "Monitor LG UltraWide",
+      "Quantity": 1,
+      "ExtendedPrice": 399.99,
+      "ShipperName": "CEX",
+      "ShippedDate": "2026-02-09",
+      "Status": "B"
+    },
+    {
+      "ProductName": "Teclado Mecánico Keychron",
+      "Quantity": 3,
+      "ExtendedPrice": 9.99,
+      "ShipperName": "CEX",
+      "ShippedDate": "2026-02-08",
+      "Status": "A"
+    },
+    {
+      "ProductName": "Ratón Logitech MX Master 3",
+      "Quantity": 1,
+      "ExtendedPrice": 49.90,
+      "ShipperName": "UPS",
+      "ShippedDate": "2026-02-11",
+      "Status": "A"
+    },
+    {
+      "ProductName": "Disco SSD Samsung 1TB",
+      "Quantity": 4,
+      "ExtendedPrice": 519.96,
+      "ShipperName": "UPS",
+      "ShippedDate": "2026-02-07",
+      "Status": "B"
+    }
+  ]
+}
